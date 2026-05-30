@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLit – Đăng nhập</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER DÙNG CHUNG ===== -->
+  <header class="site-header">
+    <div class="header-tren">
+      <div class="logo-ecolit">Eco<span>Lit</span></div>
+      <div class="thanh-tim-kiem">
+        <input type="search" placeholder="Tìm kiếm sách, tác giả, thể loại..." />
+        <button type="button">🔍 Tìm</button>
+      </div>
+      <div class="header-actions">
+        <!-- Đang ở trang đăng nhập -->
+        <a href="login.html" class="btn-dang-nhap"
+          style="background:#28a745; color:#fff;">
+          👤 Đăng nhập
+        </a>
+        <a href="cart.html" class="btn-gio-hang">
+          🛒 Giỏ hàng
+          <span class="badge-gio-hang" id="badge-gio-hang">0</span>
+        </a>
+      </div>
+    </div>
+    <div class="header-duoi">
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <a href="shop.html">📚 Cửa hàng</a>
+        <a href="about.html">🌿 Giới thiệu</a>
+        <a href="contact.html">✉️ Liên hệ</a>
+        <!-- active ở Đăng nhập -->
+        <a href="login.html" class="active">👤 Đăng nhập</a>
+        <a href="cart.html">🛒 Giỏ hàng</a>
+        <a href="thuchanh.html" class="nav-lab">🧪 LAB THỰC HÀNH</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+  <main>
+
+    <!-- =====================================================
+         TRANG ĐĂNG NHẬP
+         Form căn giữa màn hình, bo tròn, bóng đổ đẹp
+         ===================================================== -->
+    <div class="trang-dang-nhap">
+      <div class="the-dang-nhap">
+
+        <!-- Logo EcoLit trên form -->
+        <div class="logo-form">🌿 EcoLit</div>
+
+        <!-- Tiêu đề -->
+        <h1>Đăng nhập hệ thống</h1>
+
+        <!-- =====================================================
+             FORM ĐĂNG NHẬP
+             id="form-dang-nhap" để JS gắn sự kiện submit
+             JS sẽ validate email + mật khẩu
+             novalidate = tắt validate mặc định của trình duyệt
+             ===================================================== -->
+        <form id="form-dang-nhap" novalidate>
+
+          <!-- Trường Email -->
+          <div class="truong-nhap">
+            <label for="email-dang-nhap">📧 Địa chỉ Email</label>
+            <input
+              type="email"
+              id="email-dang-nhap"
+              name="email"
+              placeholder="VD: ten@gmail.com"
+            />
+            <!--
+              Span lỗi email
+              JS thêm class "hien" để hiện ra
+              id="loi-email-dn" để JS tìm thấy
+            -->
+            <span class="loi-nhap" id="loi-email-dn"></span>
+          </div>
+
+          <!-- Trường Mật khẩu -->
+          <div class="truong-nhap">
+            <label for="mat-khau-dang-nhap">🔒 Mật khẩu</label>
+            <input
+              type="password"
+              id="mat-khau-dang-nhap"
+              name="matkhau"
+              placeholder="Ít nhất 6 ký tự..."
+            />
+            <!-- Span lỗi mật khẩu -->
+            <span class="loi-nhap" id="loi-mat-khau-dn"></span>
+          </div>
+
+          <!-- Ghi nhớ + Quên mật khẩu -->
+          <div style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: .85rem;
+          ">
+            <label style="
+              display: flex;
+              align-items: center;
+              gap: 6px;
+              cursor: pointer;
+            ">
+              <input type="checkbox"
+                style="accent-color: #28a745;" />
+              Ghi nhớ đăng nhập
+            </label>
+            <a href="#"
+              style="color: #28a745; font-weight: 600;">
+              Quên mật khẩu?
+            </a>
+          </div>
+
+          <!-- Nút Đăng nhập -->
+          <button type="submit" class="btn-toan-chieu">
+            🚀 Đăng nhập
+          </button>
+
+        </form>
+        <!-- /form-dang-nhap -->
+
+        <!-- Đường kẻ phân cách -->
+        <div class="duong-phan-cach">hoặc</div>
+
+        <!-- Đăng nhập Google giả lập -->
+        <a href="#" class="btn-toan-chieu" style="
+          background: #fff;
+          color: #333;
+          border: 1.5px solid #ddd;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          margin-bottom: 0;
+        ">
+          🌐 Đăng nhập bằng Google
+        </a>
+
+        <!-- Link đăng ký -->
+        <div class="link-phu-form">
+          Chưa có tài khoản?
+          <a href="#">Đăng ký ngay</a>
+        </div>
+
+      </div>
+      <!-- /the-dang-nhap -->
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER DÙNG CHUNG ===== -->
+  <footer class="site-footer">
+    <div class="footer-luoi">
+      <div class="footer-cot">
+        <div class="footer-logo">EcoLit</div>
+        <p>Nhà sách xanh trực tuyến mô phỏng. Đồ án cuối kỳ môn Thiết kế Web.</p>
+      </div>
+      <div class="footer-cot">
+        <h4>Điều hướng</h4>
+        <ul>
+          <li><a href="index.html">🏠 Trang chủ</a></li>
+          <li><a href="shop.html">📚 Cửa hàng</a></li>
+          <li><a href="about.html">🌿 Giới thiệu</a></li>
+          <li><a href="contact.html">✉️ Liên hệ</a></li>
+          <li><a href="thuchanh.html">🧪 Lab thực hành</a></li>
+        </ul>
+      </div>
+      <div class="footer-cot">
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>📞 +84 0123 456 789</li>
+          <li>✉️ contact@ecolit.edu.vn</li>
+          <li>🕐 T2–T7: 8:00 – 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-sv">
+      <p>
+        <strong>Họ và tên: Trương Thanh Đạt</strong> |
+        MSSV: DH52300436 |
+        Lớp: D23_TH04 |
+        Nhóm 9 Thứ 7 Ca 3
+      </p>
+      <p>Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, TP.HCM</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

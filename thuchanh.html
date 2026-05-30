@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLit – Danh Sách Bài Thực Hành</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="trang-th">
+
+  <!-- =====================================================
+       HEADER DÙNG CHUNG — Giống y các trang khác
+       Tầng 1: Logo | Tìm kiếm | Đăng nhập + Giỏ hàng
+       Tầng 2: Menu căn giữa có LAB THỰC HÀNH active
+       ===================================================== -->
+  <header class="site-header">
+
+    <!-- Tầng 1 -->
+    <div class="header-tren">
+
+      <!-- Logo EcoLit -->
+      <div class="logo-ecolit">Eco<span>Lit</span></div>
+
+      <!-- Thanh tìm kiếm giữa -->
+      <div class="thanh-tim-kiem">
+        <input type="search"
+          placeholder="Tìm kiếm sách, tác giả, thể loại..." />
+        <button type="button">🔍 Tìm</button>
+      </div>
+
+      <!-- Nút Đăng nhập + Giỏ hàng -->
+      <div class="header-actions">
+        <a href="login.html" class="btn-dang-nhap">
+          👤 Đăng nhập
+        </a>
+        <a href="cart.html" class="btn-gio-hang">
+          🛒 Giỏ hàng
+          <!-- Badge số lượng — JS cập nhật từ localStorage -->
+          <span class="badge-gio-hang" id="badge-gio-hang">0</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Tầng 2: Menu điều hướng căn giữa -->
+    <div class="header-duoi">
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <a href="shop.html">📚 Cửa hàng</a>
+        <a href="about.html">🌿 Giới thiệu</a>
+        <a href="contact.html">✉️ Liên hệ</a>
+        <a href="login.html">👤 Đăng nhập</a>
+        <a href="cart.html">🛒 Giỏ hàng</a>
+        <!-- LAB THỰC HÀNH active vì đang đứng trang này -->
+        <a href="thuchanh.html" class="nav-lab active">
+          🧪 LAB THỰC HÀNH
+        </a>
+      </nav>
+    </div>
+
+  </header>
+  <!-- /HEADER -->
+
+  <!-- =====================================================
+       NỘI DUNG CHÍNH
+       ===================================================== -->
+  <main class="th-main">
+
+    <!-- Tiêu đề trang -->
+    <div class="th-tieu-de-wrap">
+      <div class="th-tieu-de-trai">
+        <h1 class="th-tieu-de">
+          <span class="th-icon-tieu-de">🧩</span>
+          Danh Sách Bài Thực Hành
+        </h1>
+      </div>
+      <div class="th-dem-lab">8 bài lab</div>
+    </div>
+
+    <!-- ===== LƯỚI 8 CARD LAB ===== -->
+    <div class="th-luoi-lab">
+
+      <!-- LAB 01 -->
+      <div class="th-card-lab">
+        <div class="th-card-tieu-de">Lab01</div>
+        <ul class="th-ds-file">
+          <li><a href="Lab/Lab01/index.html">bài 1.1</a></li>
+        </ul>
+        <a href="#" class="th-btn-xem">Xem chi tiết</a>
+      </div>
+
+      <!-- LAB 02 -->
+      <div class="th-card-lab">
+        <div class="th-card-tieu-de">Lab02: Table &amp; List</div>
+        <ul class="th-ds-file">
+          <li><a href="Lab/Lab02/Vi_du_Lab01/lab02_bai1.html">lab02_bai1</a></li>
+          <li><a href="Lab/Lab02/Vi_du_Lab01/lab02_bai2.html">lab02_bai2</a></li>
+          <li><a href="Lab/Lab02/Vi_du_Lab01/lab02_bai3.html">lab02_bai3</a></li>
+        </ul>
+        <a href="#" class="th-btn-xem">Xem chi tiết</a>
+      </div>
+
+      <!-- LAB 03 -->
+      <div class="th-card-lab">
+        <div class="th-card-tieu-de">Lab03: Frame &amp; Form</div>
+        <ul class="th-ds-file">
+          <li><a href="Lab/Lab03/Vi_du_Lab01/lab03_bai1.html">lab03_bai1</a></li>
+          <li><a href="Lab/Lab03/Vi_du_Lab01/lab03_bai2.html">lab03_bai2</a></li>
+          <li><a href="Lab/Lab03/Vi_du_Lab01/lab03_bai3.html">lab03_bai3</a></li>
+        </ul>
+        <a href="#" class="th-btn-xem">Xem chi tiết</a>
+      </div>
+
+      <!-- LAB 04 -->
+      <div class="th-card-lab">
+        <div class="th-card-tieu-de">Lab04: CSS cơ bản</div>
+        <ul class="th-ds-file">
+          <li><a href="Lab/Lab04/Vi_du/lab04_bai1.html">lab04_bai1</a></li>
+          <li><a href="Lab/Lab04/Vi_du/lab04_bai2.html">lab04_bai2</a></li>
+          <li><a href="Lab/Lab04/Vi_du/lab04_bai3.html">lab04_bai3</a></li>
+        </ul>
+        <a href="#" class="th-btn-xem">Xem chi tiết</a>
+      </div>
+
+      <!-- LAB 05 -->
+      <div class="th-card-lab">
+        <div class="th-card-tieu-de">Lab05: Các thuộc tính CSS</div>
+        <ul class="th-ds-file">
+          <li><a href="Lab/Lab05/lab5_menu.html">lab5_bai1</a></li>
+          <li><a href="Lab/Lab05/Bai_2/lab5_bai2.html">lab5_bai2</a></li>
+          <li><a href="Lab/Lab05/Bai_2/lab5_bai3.html">lab5_bai3</a></li>
+        </ul>
+        <a href="#" class="th-btn-xem">Xem chi tiết</a>
+      </div>
+
+      <!-- LAB 06 -->
+      <div class="th-card-lab">
+        <div class="th-card-tieu-de">
+          Lab06: Xây dựng layout responsive bằng CSS
+        </div>
+        <ul class="th-ds-file">
+          <li><a href="Lab/Lab06/Bai_2_Minh_hoa_layout/lab06_ menu_responsive.html">lab06_bai1</a></li>
+          <li><a href="Lab/Lab06/Bai_2_Minh_hoa_layout/lab06_bai2.html">lab06_bai2</a></li>
+          <li><a href="Lab/Lab06/Bai_2_Minh_hoa_layout/lab06_bai3.html">lab06_bai3</a></li>
+        </ul>
+        <a href="#" class="th-btn-xem">Xem chi tiết</a>
+      </div>
+
+      <!-- LAB 07 -->
+      <div class="th-card-lab">
+        <div class="th-card-tieu-de">Lab07: Javascript</div>
+        <ul class="th-ds-file">
+          <li><a href="Lab/Lab07/Vi_du/lab07_bai1.html">lab07_bai1</a></li>
+          <li><a href="Lab/Lab07/demo_bai_2/index.html">lab07_bai2</a></li>
+        </ul>
+        <a href="#" class="th-btn-xem">Xem chi tiết</a>
+      </div>
+
+      <!-- LAB 08 -->
+      <div class="th-card-lab">
+        <div class="th-card-tieu-de">Javascript nâng cao</div>
+        <ul class="th-ds-file">
+          <li><a href="Lab/Lab08/lab08_bai1_Slider.html">lab08_bai1</a></li>
+          <li><a href="Lab/Lab08/lab08_bai2_Slider_auto.html">lab08_bai2</a></li>
+          <li><a href="Lab/Lab08/lab08_bai3_json.html">lab08_bai3</a></li>
+        </ul>
+        <a href="#" class="th-btn-xem">Xem chi tiết</a>
+      </div>
+
+    </div>
+    <!-- /th-luoi-lab -->
+
+  </main>
+
+  <!-- =====================================================
+       FOOTER — Nền đen, 2 dòng căn giữa
+       ===================================================== -->
+  <footer class="th-footer">
+
+    <!-- Dòng 1: Copyright + link -->
+    <div class="th-footer-dong1">
+      <span>ECOLIT</span>
+      <span class="th-footer-sep">|</span>
+      <a href="about.html" class="th-footer-link">
+        🟩 Giới Thiệu
+      </a>
+      <span class="th-footer-sep">|</span>
+      <a href="index.html" class="th-footer-link">
+        🟩 Trang Chủ
+      </a>
+    </div>
+
+    <!-- Dòng 2: Thông tin sinh viên -->
+    <div class="th-footer-dong2">
+      Họ và tên: <strong>Trương Thanh Đạt</strong>
+      &nbsp;|&nbsp; MSSV: <strong>DH52300436</strong>
+      &nbsp;|&nbsp; Lớp: <strong>D23_TH04</strong>
+      &nbsp;|&nbsp; Nhóm 9 Thứ 7 Ca 3
+    </div>
+
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

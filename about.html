@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLit – Giới thiệu dự án</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER DÙNG CHUNG ===== -->
+  <header class="site-header">
+    <div class="header-tren">
+      <div class="logo-ecolit">Eco<span>Lit</span></div>
+      <div class="thanh-tim-kiem">
+        <input type="search" placeholder="Tìm kiếm sách, tác giả, thể loại..." />
+        <button type="button">🔍 Tìm</button>
+      </div>
+      <div class="header-actions">
+        <a href="login.html" class="btn-dang-nhap">👤 Đăng nhập</a>
+        <a href="cart.html" class="btn-gio-hang">
+          🛒 Giỏ hàng
+          <span class="badge-gio-hang" id="badge-gio-hang">0</span>
+        </a>
+      </div>
+    </div>
+    <div class="header-duoi">
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <a href="shop.html">📚 Cửa hàng</a>
+        <!-- active ở Giới thiệu -->
+        <a href="about.html" class="active">🌿 Giới thiệu</a>
+        <a href="contact.html">✉️ Liên hệ</a>
+        <a href="login.html">👤 Đăng nhập</a>
+        <a href="cart.html">🛒 Giỏ hàng</a>
+        <a href="thuchanh.html" class="nav-lab">🧪 LAB THỰC HÀNH</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+  <main>
+    <div class="trang-gioi-thieu">
+
+      <!-- =====================================================
+           PHẦN 1: BANNER TO "GIỚI THIỆU DỰ ÁN"
+           Gradient xanh đậm theo yêu cầu đề bài
+           ===================================================== -->
+      <div class="banner-gt">
+        <h1>🌿 GIỚI THIỆU DỰ ÁN</h1>
+        <p>
+          EcoLit — Website bán sách thương mại điện tử đa trang,
+          mô phỏng đầy đủ luồng mua hàng thực tế.
+          Xây dựng bằng HTML5, CSS3 và Vanilla JavaScript thuần.
+        </p>
+      </div>
+
+      <div class="container">
+
+        <!-- =====================================================
+             THÔNG TIN SINH VIÊN
+             ===================================================== -->
+        <div style="
+          background: #fff;
+          border-radius: 16px;
+          border: 2px solid #28a745;
+          padding: 28px 32px;
+          margin-bottom: 32px;
+          box-shadow: 0 4px 16px rgba(40,167,69,.12);
+        ">
+          <h2 style="
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #28a745;
+            margin-bottom: 16px;
+          ">
+            👨‍💻 Thông tin sinh viên thực hiện
+          </h2>
+
+          <!-- Bảng thông tin -->
+          <table style="
+            width: 100%;
+            border-collapse: collapse;
+            font-size: .92rem;
+          ">
+            <tbody>
+              <tr style="border-bottom: 1px solid #f0f0f0;">
+                <td style="padding:10px 14px; font-weight:700; color:#555; width:220px;">
+                  Họ và tên
+                </td>
+                <td style="padding:10px 14px; font-weight:800; color:#222;">
+                  Trương Thanh Đạt
+                </td>
+              </tr>
+              <tr style="border-bottom: 1px solid #f0f0f0;">
+                <td style="padding:10px 14px; font-weight:700; color:#555;">MSSV</td>
+                <td style="padding:10px 14px; font-weight:800; color:#222;">DH52300436</td>
+              </tr>
+              <tr style="border-bottom: 1px solid #f0f0f0;">
+                <td style="padding:10px 14px; font-weight:700; color:#555;">Lớp</td>
+                <td style="padding:10px 14px; color:#444;">D23_TH04</td>
+              </tr>
+              <tr style="border-bottom: 1px solid #f0f0f0;">
+                <td style="padding:10px 14px; font-weight:700; color:#555;">Nhóm</td>
+                <td style="padding:10px 14px; color:#444;">Nhóm 9 – Thứ 7 Ca 3</td>
+              </tr>
+              <tr style="border-bottom: 1px solid #f0f0f0;">
+                <td style="padding:10px 14px; font-weight:700; color:#555;">Môn học</td>
+                <td style="padding:10px 14px; color:#444;">Thiết kế Web</td>
+              </tr>
+              <tr>
+                <td style="padding:10px 14px; font-weight:700; color:#555;">Địa chỉ</td>
+                <td style="padding:10px 14px; color:#444;">
+                  180 Cao Lỗ, Phường 4, Quận 8, TP.HCM
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- =====================================================
+             PHẦN 2: CÁC CHỨC NĂNG ĐÃ LÀM
+             Dạng lưới card, mỗi card có icon + tiêu đề + list
+             ===================================================== -->
+        <h2 class="tieu-de-section">⚙️ Các chức năng đã làm</h2>
+
+        <div class="luoi-chuc-nang">
+
+          <!-- Card 1: Giỏ hàng -->
+          <div class="card-chuc-nang">
+            <span class="icon-cn">🛒</span>
+            <h3>Giỏ hàng thực tế</h3>
+            <ul>
+              <li>Lưu dữ liệu vào localStorage</li>
+              <li>Thêm / xóa sản phẩm</li>
+              <li>Tăng / giảm số lượng</li>
+              <li>Tự cập nhật tổng tiền</li>
+              <li>Badge số đếm trên header</li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Đăng nhập -->
+          <div class="card-chuc-nang">
+            <span class="icon-cn">🔐</span>
+            <h3>Đăng nhập & Xác thực</h3>
+            <ul>
+              <li>Kiểm tra định dạng email</li>
+              <li>Kiểm tra mật khẩu ≥ 6 ký tự</li>
+              <li>Hiển thị lỗi inline dưới input</li>
+              <li>Viền đỏ khi input sai</li>
+              <li>Thông báo thành công</li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Tìm kiếm & Lọc -->
+          <div class="card-chuc-nang">
+            <span class="icon-cn">🔍</span>
+            <h3>Tìm kiếm & Lọc sản phẩm</h3>
+            <ul>
+              <li>Thanh tìm kiếm trên header</li>
+              <li>Sidebar lọc checkbox</li>
+              <li>Lọc theo danh mục</li>
+              <li>Lọc theo thể loại sách</li>
+              <li>Lọc theo nhà xuất bản</li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Responsive -->
+          <div class="card-chuc-nang">
+            <span class="icon-cn">📱</span>
+            <h3>Responsive Design</h3>
+            <ul>
+              <li>Tương thích mọi màn hình</li>
+              <li>Media query 3 breakpoint</li>
+              <li>Flexbox & CSS Grid</li>
+              <li>Menu ẩn trên mobile</li>
+              <li>Lưới sách tự co giãn</li>
+            </ul>
+          </div>
+
+          <!-- Card 5: Trang chi tiết -->
+          <div class="card-chuc-nang">
+            <span class="icon-cn">📖</span>
+            <h3>Trang Chi tiết sản phẩm</h3>
+            <ul>
+              <li>Ảnh lớn + thumbnail</li>
+              <li>Giá sale + nhãn giảm giá</li>
+              <li>Chọn số lượng tăng/giảm</li>
+              <li>Sách liên quan</li>
+              <li>Mô tả chi tiết sản phẩm</li>
+            </ul>
+          </div>
+
+          <!-- Card 6: Liên hệ -->
+          <div class="card-chuc-nang">
+            <span class="icon-cn">✉️</span>
+            <h3>Form Liên hệ</h3>
+            <ul>
+              <li>Validation 3 trường</li>
+              <li>Kiểm tra email hợp lệ</li>
+              <li>Hiển thị lỗi màu đỏ</li>
+              <li>Reset form sau gửi</li>
+              <li>Chọn chủ đề liên hệ</li>
+            </ul>
+          </div>
+
+          <!-- Card 7: Giao diện chung -->
+          <div class="card-chuc-nang">
+            <span class="icon-cn">🎨</span>
+            <h3>Giao diện & UX</h3>
+            <ul>
+              <li>Header 2 tầng sticky</li>
+              <li>Menu căn giữa đều</li>
+              <li>Footer 3 cột thống nhất</li>
+              <li>Hero banner bắt mắt</li>
+              <li>Hover animation mượt</li>
+            </ul>
+          </div>
+
+          <!-- Card 8: Trang Lab -->
+          <div class="card-chuc-nang">
+            <span class="icon-cn">🧪</span>
+            <h3>Trang Lab thực hành</h3>
+            <ul>
+              <li>Liệt kê Lab01 – Lab08</li>
+              <li>Card hiển thị file từng Lab</li>
+              <li>Nút "Xem chi tiết" mỗi Lab</li>
+              <li>Lưới grid tự động co giãn</li>
+              <li>Banner header nổi bật</li>
+            </ul>
+          </div>
+
+        </div>
+        <!-- /luoi-chuc-nang -->
+
+        <!-- =====================================================
+             PHẦN 3: CÔNG NGHỆ SỬ DỤNG
+             ===================================================== -->
+        <div style="margin-top: 48px;">
+          <h2 class="tieu-de-section">🛠️ Công nghệ sử dụng</h2>
+
+          <div class="luoi-cong-nghe">
+
+            <!-- HTML5 -->
+            <div class="the-cn">
+              <span class="icon-cn2">🌐</span>
+              <h3>HTML5</h3>
+              <p>
+                Cấu trúc semantic chuẩn,
+                thẻ section / article / aside,
+                aria-label cho accessibility,
+                form với novalidate.
+              </p>
+            </div>
+
+            <!-- CSS3 -->
+            <div class="the-cn">
+              <span class="icon-cn2">🎨</span>
+              <h3>CSS3</h3>
+              <p>
+                CSS Variables, Flexbox, CSS Grid,
+                Media Queries responsive,
+                Sticky positioning, Transition
+                animation hover mượt mà.
+              </p>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="the-cn">
+              <span class="icon-cn2">⚡</span>
+              <h3>Vanilla JavaScript</h3>
+              <p>
+                localStorage giỏ hàng thực tế,
+                DOM manipulation, Event listeners,
+                Form validation, Regex kiểm tra email,
+                Render HTML động.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- =====================================================
+             BẢNG CẤU TRÚC FILE DỰ ÁN
+             ===================================================== -->
+        <div style="
+          margin-top: 48px;
+          background: #fff;
+          border-radius: 16px;
+          padding: 28px 32px;
+          border: 1px solid #e0e0e0;
+          box-shadow: 0 2px 8px rgba(0,0,0,.06);
+        ">
+          <h2 style="
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #28a745;
+            margin-bottom: 18px;
+          ">
+            📁 Cấu trúc file dự án (10 file)
+          </h2>
+
+          <table style="
+            width: 100%;
+            border-collapse: collapse;
+            font-size: .9rem;
+          ">
+            <thead>
+              <tr style="background: #f5f6f2;">
+                <th style="
+                  padding: 10px 14px;
+                  text-align: left;
+                  font-size: .78rem;
+                  text-transform: uppercase;
+                  color: #666;
+                  border-bottom: 2px solid #e0e0e0;
+                ">
+                  File
+                </th>
+                <th style="
+                  padding: 10px 14px;
+                  text-align: left;
+                  font-size: .78rem;
+                  text-transform: uppercase;
+                  color: #666;
+                  border-bottom: 2px solid #e0e0e0;
+                ">
+                  Trang
+                </th>
+                <th style="
+                  padding: 10px 14px;
+                  text-align: left;
+                  font-size: .78rem;
+                  text-transform: uppercase;
+                  color: #666;
+                  border-bottom: 2px solid #e0e0e0;
+                ">
+                  Chức năng chính
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 14px;">
+                  <code style="
+                    background:#f0f8f0;
+                    padding:2px 8px;
+                    border-radius:4px;
+                    color:#1e8035;
+                    font-size:.88rem;
+                  ">index.html</code>
+                </td>
+                <td style="padding:10px 14px;">Trang chủ</td>
+                <td style="padding:10px 14px; color:#555;">
+                  Hero banner, danh mục, sách bán chạy, khuyến mãi
+                </td>
+              </tr>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 14px;">
+                  <code style="background:#f0f8f0;padding:2px 8px;border-radius:4px;color:#1e8035;font-size:.88rem;">shop.html</code>
+                </td>
+                <td style="padding:10px 14px;">Cửa hàng</td>
+                <td style="padding:10px 14px;color:#555;">
+                  Sidebar lọc checkbox, lưới 12 sản phẩm sát nhau
+                </td>
+              </tr>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 14px;">
+                  <code style="background:#f0f8f0;padding:2px 8px;border-radius:4px;color:#1e8035;font-size:.88rem;">detail.html</code>
+                </td>
+                <td style="padding:10px 14px;">Chi tiết sản phẩm</td>
+                <td style="padding:10px 14px;color:#555;">
+                  Ảnh lớn, giá sale, số lượng, mô tả, sách liên quan
+                </td>
+              </tr>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 14px;">
+                  <code style="background:#f0f8f0;padding:2px 8px;border-radius:4px;color:#1e8035;font-size:.88rem;">cart.html</code>
+                </td>
+                <td style="padding:10px 14px;">Giỏ hàng</td>
+                <td style="padding:10px 14px;color:#555;">
+                  Load từ localStorage, tăng/giảm → cập nhật tổng tiền
+                </td>
+              </tr>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 14px;">
+                  <code style="background:#f0f8f0;padding:2px 8px;border-radius:4px;color:#1e8035;font-size:.88rem;">login.html</code>
+                </td>
+                <td style="padding:10px 14px;">Đăng nhập</td>
+                <td style="padding:10px 14px;color:#555;">
+                  Form căn giữa, validation email + mật khẩu
+                </td>
+              </tr>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 14px;">
+                  <code style="background:#f0f8f0;padding:2px 8px;border-radius:4px;color:#1e8035;font-size:.88rem;">contact.html</code>
+                </td>
+                <td style="padding:10px 14px;">Liên hệ</td>
+                <td style="padding:10px 14px;color:#555;">
+                  Thông tin + form validation 3 trường
+                </td>
+              </tr>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 14px;">
+                  <code style="background:#f0f8f0;padding:2px 8px;border-radius:4px;color:#1e8035;font-size:.88rem;">about.html</code>
+                </td>
+                <td style="padding:10px 14px;">Giới thiệu</td>
+                <td style="padding:10px 14px;color:#555;">
+                  Banner, card chức năng Grid, công nghệ sử dụng
+                </td>
+              </tr>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 14px;">
+                  <code style="background:#f0f8f0;padding:2px 8px;border-radius:4px;color:#1e8035;font-size:.88rem;">thuchanh.html</code>
+                </td>
+                <td style="padding:10px 14px;">Lab thực hành</td>
+                <td style="padding:10px 14px;color:#555;">
+                  Lưới 8 card Lab01–Lab08 với danh sách file
+                </td>
+              </tr>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 14px;">
+                  <code style="background:#fff3e0;padding:2px 8px;border-radius:4px;color:#e65100;font-size:.88rem;">style.css</code>
+                </td>
+                <td style="padding:10px 14px;">CSS toàn dự án</td>
+                <td style="padding:10px 14px;color:#555;">
+                  Variables, Grid, Flex, Responsive 3 breakpoint
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:10px 14px;">
+                  <code style="background:#fff3e0;padding:2px 8px;border-radius:4px;color:#e65100;font-size:.88rem;">main.js</code>
+                </td>
+                <td style="padding:10px 14px;">JavaScript</td>
+                <td style="padding:10px 14px;color:#555;">
+                  localStorage giỏ hàng, validation, badge, render
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Lời cảm ơn -->
+        <div style="
+          text-align: center;
+          padding: 44px 20px;
+          margin-top: 32px;
+          background: linear-gradient(135deg, #0f3d1a, #1e7a35);
+          border-radius: 16px;
+          color: #fff;
+        ">
+          <div style="font-size: 2.5rem; margin-bottom: 14px;">💚</div>
+          <h2 style="
+            font-size: 1.4rem;
+            font-weight: 900;
+            margin-bottom: 14px;
+          ">
+            Lời cảm ơn
+          </h2>
+          <p style="
+            font-size: .95rem;
+            opacity: .9;
+            line-height: 1.9;
+            max-width: 580px;
+            margin: 0 auto;
+          ">
+            Em xin chân thành cảm ơn <strong>Quý Thầy/Cô</strong>
+            đã tận tình hướng dẫn và truyền đạt kiến thức
+            trong suốt học kỳ vừa qua. Đây là đồ án cuối kỳ
+            em đã cố gắng thực hiện với tất cả tâm huyết.
+            <br/><br/>
+            <em style="color: #a8f0b8;">
+              "Mỗi dòng code là một bước tiến —
+              mỗi cuốn sách là một hành động xanh." 🌿
+            </em>
+          </p>
+        </div>
+
+      </div>
+      <!-- /container -->
+    </div>
+    <!-- /trang-gioi-thieu -->
+  </main>
+
+  <!-- ===== FOOTER DÙNG CHUNG ===== -->
+  <footer class="site-footer">
+    <div class="footer-luoi">
+      <div class="footer-cot">
+        <div class="footer-logo">EcoLit</div>
+        <p>Nhà sách xanh trực tuyến mô phỏng. Đồ án cuối kỳ môn Thiết kế Web.</p>
+      </div>
+      <div class="footer-cot">
+        <h4>Điều hướng</h4>
+        <ul>
+          <li><a href="index.html">🏠 Trang chủ</a></li>
+          <li><a href="shop.html">📚 Cửa hàng</a></li>
+          <li><a href="about.html">🌿 Giới thiệu</a></li>
+          <li><a href="contact.html">✉️ Liên hệ</a></li>
+          <li><a href="thuchanh.html">🧪 Lab thực hành</a></li>
+        </ul>
+      </div>
+      <div class="footer-cot">
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>📞 +84 0123 456 789</li>
+          <li>✉️ contact@ecolit.edu.vn</li>
+          <li>🕐 T2–T7: 8:00 – 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-sv">
+      <p>
+        <strong>Họ và tên: Trương Thanh Đạt</strong> |
+        MSSV: DH52300436 |
+        Lớp: D23_TH04 |
+        Nhóm 9 Thứ 7 Ca 3
+      </p>
+      <p>Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, TP.HCM</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

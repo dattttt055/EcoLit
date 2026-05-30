@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLit – Chi tiết sản phẩm</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER DÙNG CHUNG ===== -->
+  <header class="site-header">
+    <div class="header-tren">
+      <div class="logo-ecolit">Eco<span>Lit</span></div>
+      <div class="thanh-tim-kiem">
+        <input type="search" placeholder="Tìm kiếm sách, tác giả, thể loại..." />
+        <button type="button">🔍 Tìm</button>
+      </div>
+      <div class="header-actions">
+        <a href="login.html" class="btn-dang-nhap">👤 Đăng nhập</a>
+        <a href="cart.html" class="btn-gio-hang">
+          🛒 Giỏ hàng
+          <span class="badge-gio-hang" id="badge-gio-hang">0</span>
+        </a>
+      </div>
+    </div>
+    <div class="header-duoi">
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <!-- Trang detail thuộc Cửa hàng nên active ở đây -->
+        <a href="shop.html" class="active">📚 Cửa hàng</a>
+        <a href="about.html">🌿 Giới thiệu</a>
+        <a href="contact.html">✉️ Liên hệ</a>
+        <a href="login.html">👤 Đăng nhập</a>
+        <a href="cart.html">🛒 Giỏ hàng</a>
+        <a href="thuchanh.html" class="nav-lab">🧪 LAB THỰC HÀNH</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+  <main>
+    <div class="container trang-chi-tiet">
+
+      <!-- ===== BREADCRUMB ===== -->
+      <div class="breadcrumb">
+        <a href="index.html">Trang chủ</a> &rsaquo;
+        <a href="shop.html">Cửa hàng</a> &rsaquo;
+        <strong>Bền vững từ trong ra ngoài</strong>
+      </div>
+
+      <!-- =====================================================
+           LƯỚI 2 CỘT: Ảnh trái | Thông tin phải
+           ===================================================== -->
+      <div class="luoi-chi-tiet">
+
+        <!-- Cột trái: Ảnh sản phẩm -->
+        <div class="anh-chi-tiet">
+          <!-- Ảnh lớn chính — thay bằng <img src="anh/sp1.jpg"> -->
+          <div class="anh-gia" style="height: 440px;">
+            Hình Chi Tiết SP
+          </div>
+
+          <!-- Thumbnails nhỏ phía dưới -->
+          <div style="
+            display: flex;
+            gap: 10px;
+            margin-top: 12px;
+          ">
+            <div class="anh-gia" style="
+              width: 70px; height: 70px;
+              border: 2px solid #28a745;
+              font-size: .7rem;
+            ">H1</div>
+            <div class="anh-gia" style="
+              width: 70px; height: 70px;
+              font-size: .7rem;
+            ">H2</div>
+            <div class="anh-gia" style="
+              width: 70px; height: 70px;
+              font-size: .7rem;
+            ">H3</div>
+          </div>
+        </div>
+        <!-- /anh-chi-tiet -->
+
+        <!-- Cột phải: Thông tin sách -->
+        <div class="thong-tin-chi-tiet">
+
+          <!-- Nhãn thương hiệu -->
+          <div class="nhan-thuong-hieu">
+            NXB Trẻ · Môi trường & Lối sống
+          </div>
+
+          <!-- Tên sách lớn -->
+          <h1 class="ten-sach-lon">
+            Bền vững từ trong ra ngoài
+          </h1>
+
+          <!-- Tác giả -->
+          <div class="ten-tac-gia">
+            ✍️ Tác giả: <strong>Lê Văn An</strong>
+          </div>
+
+          <!-- Sao đánh giá -->
+          <div style="font-size: .9rem; color: #f59e0b;">
+            ⭐⭐⭐⭐⭐
+            <span style="color: #888; font-size: .82rem; margin-left: 6px;">
+              4.9/5 (128 đánh giá)
+            </span>
+          </div>
+
+          <!-- Khu vực giá + nhãn sale -->
+          <div class="khu-vuc-gia">
+            <span class="gia-ban-moi">199.000₫</span>
+            <span class="gia-goc-cu">299.000₫</span>
+            <span class="nhan-sale">-33%</span>
+          </div>
+
+          <!-- Trạng thái hàng -->
+          <div style="font-size: .88rem;">
+            <span style="color: #28a745; font-weight: 700;">
+              ✔ Còn hàng
+            </span>
+            <span style="color: #888; margin-left: 10px;">
+              · Đã bán: 342 cuốn
+            </span>
+          </div>
+
+          <!-- Thông tin chi tiết sách -->
+          <div class="meta-chi-tiet">
+            <div><strong>Tác giả:</strong> Lê Văn An</div>
+            <div><strong>Nhà xuất bản:</strong> NXB Trẻ</div>
+            <div><strong>Năm xuất bản:</strong> 2024</div>
+            <div><strong>Số trang:</strong> 312 trang</div>
+            <div><strong>Ngôn ngữ:</strong> Tiếng Việt</div>
+            <div><strong>Hình thức:</strong> Bìa mềm</div>
+          </div>
+
+          <!-- Hàng chọn số lượng -->
+          <div class="hang-so-luong">
+            <label>Số lượng:</label>
+            <div class="hop-so-luong">
+              <!-- id="btn-giam-detail" để JS gắn sự kiện -->
+              <button
+                class="btn-tang-giam"
+                id="btn-giam-detail">−</button>
+
+              <!-- Ô số lượng -->
+              <input
+                class="o-so-luong"
+                id="so-luong-detail"
+                type="number"
+                value="1"
+                min="1"
+              />
+
+              <!-- id="btn-tang-detail" để JS gắn sự kiện -->
+              <button
+                class="btn-tang-giam"
+                id="btn-tang-detail">+</button>
+            </div>
+          </div>
+
+          <!-- Hàng nút hành động -->
+          <div class="hang-hanh-dong">
+            <!--
+              data-id="sp1" để JS biết thêm sản phẩm nào vào giỏ
+              id="btn-them-gio-detail" để JS gắn sự kiện
+            -->
+            <button
+              class="btn-chinh"
+              id="btn-them-gio-detail"
+              data-id="sp1">
+              🛒 Thêm vào giỏ
+            </button>
+
+            <a href="cart.html" class="btn-phu">
+              ⚡ Mua ngay
+            </a>
+          </div>
+
+          <!-- Chính sách mua hàng -->
+          <div style="
+            background: #f0f8f0;
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-size: .82rem;
+            color: #555;
+            line-height: 2;
+          ">
+            🚚 <strong>Miễn phí vận chuyển</strong>
+            đơn hàng từ 300.000₫<br/>
+            🔄 <strong>Đổi trả trong 7 ngày</strong>
+            nếu sách bị lỗi in<br/>
+            🔒 <strong>Thanh toán bảo mật</strong>
+            qua nhiều phương thức
+          </div>
+
+        </div>
+        <!-- /thong-tin-chi-tiet -->
+      </div>
+      <!-- /luoi-chi-tiet -->
+
+      <!-- ===== MÔ TẢ SẢN PHẨM ===== -->
+      <div class="mo-ta-san-pham">
+        <h2>📖 Mô tả sản phẩm</h2>
+        <p>
+          <strong>"Bền vững từ trong ra ngoài"</strong> là cuốn sách
+          gối đầu giường cho những ai muốn bắt đầu hành trình
+          sống xanh một cách có hệ thống và thiết thực nhất.
+        </p>
+        <p>
+          Tác giả Lê Văn An, với hơn 15 năm nghiên cứu về
+          phát triển bền vững, đã khéo léo đan xen những kiến
+          thức khoa học với câu chuyện đời thực để người đọc
+          dễ dàng tiếp cận và áp dụng vào cuộc sống hàng ngày.
+        </p>
+        <p>
+          Cuốn sách chia thành 3 phần: <em>Tư duy bền vững</em>,
+          <em>Hành động xanh</em> và <em>Xây dựng cộng đồng</em>
+          — mỗi phần kèm bài tập thực hành cụ thể.
+        </p>
+        <p>
+          📌 <strong>Phù hợp cho:</strong> Người mới bắt đầu
+          quan tâm đến môi trường, học sinh sinh viên, các
+          nhà hoạt động xã hội.
+        </p>
+      </div>
+
+      <!-- ===== SÁCH LIÊN QUAN ===== -->
+      <div style="margin-top: 36px;">
+        <h2 class="tieu-de-section">📚 Sách liên quan</h2>
+        <div class="luoi-sach">
+
+          <div class="the-sach">
+            <a href="detail.html">
+              <div class="anh-gia" style="height:200px;">Hình SP 2</div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Nguyễn Minh Bảo</div>
+              <div class="ten-sach">Sách cho thành phố xanh</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">240.000₫</span>
+                <span class="gia-cu">320.000₫</span>
+              </div>
+            </div>
+            <button class="btn-them-gio" data-id="sp2">
+              + Thêm vào giỏ
+            </button>
+          </div>
+
+          <div class="the-sach">
+            <a href="detail.html">
+              <div class="anh-gia" style="height:200px;">Hình SP 3</div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Phan Thị Cẩm</div>
+              <div class="ten-sach">Hành trình tái chế</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">189.000₫</span>
+                <span class="gia-cu">250.000₫</span>
+              </div>
+            </div>
+            <button class="btn-them-gio" data-id="sp3">
+              + Thêm vào giỏ
+            </button>
+          </div>
+
+          <div class="the-sach">
+            <a href="detail.html">
+              <div class="anh-gia" style="height:200px;">Hình SP 5</div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Hoàng Lan</div>
+              <div class="ten-sach">Sống xanh giữa thành phố</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">210.000₫</span>
+                <span class="gia-cu">280.000₫</span>
+              </div>
+            </div>
+            <button class="btn-them-gio" data-id="sp5">
+              + Thêm vào giỏ
+            </button>
+          </div>
+
+          <div class="the-sach">
+            <a href="detail.html">
+              <div class="anh-gia" style="height:200px;">Hình SP 7</div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Quốc Tuấn</div>
+              <div class="ten-sach">Kết nối sinh thái</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">275.000₫</span>
+                <span class="gia-cu">350.000₫</span>
+              </div>
+            </div>
+            <button class="btn-them-gio" data-id="sp7">
+              + Thêm vào giỏ
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+    <!-- /container -->
+  </main>
+
+  <!-- ===== FOOTER DÙNG CHUNG ===== -->
+  <footer class="site-footer">
+    <div class="footer-luoi">
+      <div class="footer-cot">
+        <div class="footer-logo">EcoLit</div>
+        <p>Nhà sách xanh trực tuyến mô phỏng. Đồ án cuối kỳ môn Thiết kế Web.</p>
+      </div>
+      <div class="footer-cot">
+        <h4>Điều hướng</h4>
+        <ul>
+          <li><a href="index.html">🏠 Trang chủ</a></li>
+          <li><a href="shop.html">📚 Cửa hàng</a></li>
+          <li><a href="about.html">🌿 Giới thiệu</a></li>
+          <li><a href="contact.html">✉️ Liên hệ</a></li>
+          <li><a href="thuchanh.html">🧪 Lab thực hành</a></li>
+        </ul>
+      </div>
+      <div class="footer-cot">
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>📞 +84 0123 456 789</li>
+          <li>✉️ contact@ecolit.edu.vn</li>
+          <li>🕐 T2–T7: 8:00 – 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-sv">
+      <p>
+        <strong>Họ và tên: Trương Thanh Đạt</strong> |
+        MSSV: DH52300436 |
+        Lớp: D23_TH04 |
+        Nhóm 9 Thứ 7 Ca 3
+      </p>
+      <p>Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, TP.HCM</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

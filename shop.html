@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLit – Cửa hàng</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER DÙNG CHUNG ===== -->
+  <header class="site-header">
+    <div class="header-tren">
+      <div class="logo-ecolit">Eco<span>Lit</span></div>
+      <div class="thanh-tim-kiem">
+        <input type="search" placeholder="Tìm kiếm sách, tác giả, thể loại..." />
+        <button type="button">🔍 Tìm</button>
+      </div>
+      <div class="header-actions">
+        <a href="login.html" class="btn-dang-nhap">👤 Đăng nhập</a>
+        <a href="cart.html" class="btn-gio-hang">
+          🛒 Giỏ hàng
+          <span class="badge-gio-hang" id="badge-gio-hang">0</span>
+        </a>
+      </div>
+    </div>
+    <div class="header-duoi">
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <!-- active ở Cửa hàng -->
+        <a href="shop.html" class="active">📚 Cửa hàng</a>
+        <a href="about.html">🌿 Giới thiệu</a>
+        <a href="contact.html">✉️ Liên hệ</a>
+        <a href="login.html">👤 Đăng nhập</a>
+        <a href="cart.html">🛒 Giỏ hàng</a>
+        <a href="thuchanh.html" class="nav-lab">🧪 LAB THỰC HÀNH</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+  <main>
+    <div class="container">
+
+      <!-- Breadcrumb -->
+      <div class="breadcrumb" style="padding: 18px 0 0;">
+        <a href="index.html">Trang chủ</a> &rsaquo;
+        <strong>Cửa hàng</strong>
+      </div>
+
+      <!-- =====================================================
+           BỐ CỤC SHOP 2 CỘT: Sidebar | Lưới sản phẩm
+           ===================================================== -->
+      <div class="bo-cuc-shop">
+
+        <!-- ===== SIDEBAR BỘ LỌC ===== -->
+        <aside class="sidebar-loc">
+
+          <!-- Danh mục sản phẩm -->
+          <div class="khoi-loc">
+            <h4>📦 Danh mục</h4>
+            <label class="dong-checkbox">
+              <input type="checkbox" checked /> Tất cả sản phẩm
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> Sách giấy
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> Sách điện tử (PDF)
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> Combo sách
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> Sách thiếu nhi
+            </label>
+          </div>
+
+          <!-- Thể loại sách -->
+          <div class="khoi-loc">
+            <h4>📚 Thể loại</h4>
+            <label class="dong-checkbox">
+              <input type="checkbox" checked /> 🌿 Môi trường
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> ♻️ Tái chế
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> 🌱 Lối sống xanh
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> 📊 Kinh tế bền vững
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> 🏙️ Đô thị xanh
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> 🌊 Bảo tồn đại dương
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> 🌾 Nông nghiệp sạch
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> ☀️ Năng lượng tái tạo
+            </label>
+          </div>
+
+          <!-- Nhà xuất bản -->
+          <div class="khoi-loc">
+            <h4>🏢 Nhà xuất bản</h4>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> NXB Trẻ
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> NXB Kim Đồng
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> NXB Tổng hợp
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> NXB Khoa học
+            </label>
+          </div>
+
+          <!-- Đánh giá -->
+          <div class="khoi-loc">
+            <h4>⭐ Đánh giá</h4>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> ⭐⭐⭐⭐⭐ 5 sao
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> ⭐⭐⭐⭐ 4 sao trở lên
+            </label>
+            <label class="dong-checkbox">
+              <input type="checkbox" /> ⭐⭐⭐ 3 sao trở lên
+            </label>
+          </div>
+
+        </aside>
+        <!-- /SIDEBAR -->
+
+        <!-- ===== LƯỚI SẢN PHẨM ===== -->
+        <div>
+
+          <!-- Thanh sắp xếp -->
+          <div class="thanh-sap-xep">
+            <span>Hiển thị <strong>12</strong> sản phẩm</span>
+            <select>
+              <option>Sắp xếp: Mặc định</option>
+              <option>Giá: Thấp → Cao</option>
+              <option>Giá: Cao → Thấp</option>
+              <option>Mới nhất</option>
+              <option>Bán chạy nhất</option>
+            </select>
+          </div>
+
+          <!-- Lưới sản phẩm sát nhau -->
+          <div class="luoi-san-pham">
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp2.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">	
+Quất Tử Bất Toan</div>
+              <div class="ten-sach">Hà Thanh Hải Yến</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">147.000₫</span>
+                <span class="gia-cu">190.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp1">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp1.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">	
+Peter Wohlleben</div>
+              <div class="ten-sach">Đời Sống Bí Ẩn Của Cây</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">240.000₫</span>
+                <span class="gia-cu">320.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp2">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp3.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Tuế Kiến</div>
+              <div class="ten-sach">Hồ Điệp Và Kình Ngư</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">189.000₫</span>
+                <span class="gia-cu">250.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp3">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp4.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Hector Malot</div>
+              <div class="ten-sach">Không Gia Đình</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">299.000₫</span>
+                <span class="gia-cu">380.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp4">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp5.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Fredrik Backman</div>
+              <div class="ten-sach">Beartown - Thị Trấn Nhỏ, Giấc Mơ Lớn</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">210.000₫</span>
+                <span class="gia-cu">280.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp5">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp2.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">	
+Quất Tử Bất Toan</div>
+              <div class="ten-sach">Hà Thanh Hải Yến</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">147.000₫</span>
+                <span class="gia-cu">190.000₫</span>
+              </div>
+            </div>
+
+              <button class="btn-them-gio" data-id="sp6">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp1.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">	
+Peter Wohlleben</div>
+              <div class="ten-sach">Đời Sống Bí Ẩn Của Cây</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">240.000₫</span>
+                <span class="gia-cu">320.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp7">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp3.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Tuế Kiến</div>
+              <div class="ten-sach">Hồ Điệp Và Kình Ngư</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">189.000₫</span>
+                <span class="gia-cu">250.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp8">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp4.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Hector Malot</div>
+              <div class="ten-sach">Không Gia Đình</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">299.000₫</span>
+                <span class="gia-cu">380.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp1">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                 <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp5.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Fredrik Backman</div>
+              <div class="ten-sach">Beartown - Thị Trấn Nhỏ, Giấc Mơ Lớn</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">210.000₫</span>
+                <span class="gia-cu">280.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp2">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp3.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Tuế Kiến</div>
+              <div class="ten-sach">Hồ Điệp Và Kình Ngư</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">189.000₫</span>
+                <span class="gia-cu">250.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp3">+ Thêm vào giỏ</button>
+            </div>
+
+            <div class="the-sach">
+              <a href="#">
+                <div class="anh-gia" style="height: 210px;"><img src="images/hinhsp4.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Hector Malot</div>
+              <div class="ten-sach">Không Gia Đình</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">299.000₫</span>
+                <span class="gia-cu">380.000₫</span>
+              </div>
+            </div>
+              <button class="btn-them-gio" data-id="sp4">+ Thêm vào giỏ</button>
+            </div>
+
+          </div>
+          <!-- /luoi-san-pham -->
+
+          <!-- Phân trang giả lập -->
+          <div class="phan-trang">
+            <a href="#" class="active">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">→</a>
+          </div>
+
+        </div>
+        <!-- /khu vực lưới -->
+
+      </div>
+      <!-- /bo-cuc-shop -->
+    </div>
+    <!-- /container -->
+  </main>
+
+  <!-- ===== FOOTER DÙNG CHUNG ===== -->
+  <footer class="site-footer">
+    <div class="footer-luoi">
+      <div class="footer-cot">
+        <div class="footer-logo">EcoLit</div>
+        <p>Nhà sách xanh trực tuyến mô phỏng. Đồ án cuối kỳ môn Thiết kế Web.</p>
+      </div>
+      <div class="footer-cot">
+        <h4>Điều hướng</h4>
+        <ul>
+          <li><a href="index.html">🏠 Trang chủ</a></li>
+          <li><a href="shop.html">📚 Cửa hàng</a></li>
+          <li><a href="about.html">🌿 Giới thiệu</a></li>
+          <li><a href="contact.html">✉️ Liên hệ</a></li>
+          <li><a href="thuchanh.html">🧪 Lab thực hành</a></li>
+        </ul>
+      </div>
+      <div class="footer-cot">
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>📞 +84 0123 456 789</li>
+          <li>✉️ contact@ecolit.edu.vn</li>
+          <li>🕐 T2–T7: 8:00 – 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-sv">
+      <p>
+        <strong>Họ và tên: Trương Thanh Đạt</strong> |
+        MSSV: DH52300436 |
+        Lớp: D23_TH04 |
+        Nhóm 9 Thứ 7 Ca 3
+      </p>
+      <p>Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, TP.HCM</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

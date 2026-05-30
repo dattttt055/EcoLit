@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLit – Giỏ hàng</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER DÙNG CHUNG ===== -->
+  <header class="site-header">
+    <div class="header-tren">
+      <div class="logo-ecolit">Eco<span>Lit</span></div>
+      <div class="thanh-tim-kiem">
+        <input type="search" placeholder="Tìm kiếm sách, tác giả, thể loại..." />
+        <button type="button">🔍 Tìm</button>
+      </div>
+      <div class="header-actions">
+        <a href="login.html" class="btn-dang-nhap">👤 Đăng nhập</a>
+        <a href="cart.html" class="btn-gio-hang"
+          style="background:#1e8035;">
+          🛒 Giỏ hàng
+          <span class="badge-gio-hang" id="badge-gio-hang">0</span>
+        </a>
+      </div>
+    </div>
+    <div class="header-duoi">
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <a href="shop.html">📚 Cửa hàng</a>
+        <a href="about.html">🌿 Giới thiệu</a>
+        <a href="contact.html">✉️ Liên hệ</a>
+        <a href="login.html">👤 Đăng nhập</a>
+        <!-- active ở Giỏ hàng -->
+        <a href="cart.html" class="active">🛒 Giỏ hàng</a>
+        <a href="thuchanh.html" class="nav-lab">🧪 LAB THỰC HÀNH</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+  <main>
+    <div class="container trang-gio-hang">
+
+      <!-- Tiêu đề trang -->
+      <h1 style="
+        font-size: 1.6rem;
+        font-weight: 900;
+        margin-bottom: 6px;
+      ">
+        🛒 Giỏ hàng của bạn
+      </h1>
+      <p style="color: #666; font-size: .9rem; margin-bottom: 24px;">
+        Quản lý sản phẩm và tiến hành thanh toán.
+      </p>
+
+      <!-- =====================================================
+           LƯỚI 2 KHỐI: Giỏ hàng | Tóm tắt đơn
+           ===================================================== -->
+      <div class="luoi-gio-hang">
+
+        <!-- =====================================================
+             KHỐI TRÁI — Bảng sản phẩm trong giỏ
+             id="khu-vuc-gio-hang" để JS render vào đây
+             JS đọc localStorage và vẽ HTML tự động
+             ===================================================== -->
+        <div>
+          <div class="bang-gio-hang">
+
+            <!--
+              Phần tử này có id="khu-vuc-gio-hang"
+              JS sẽ xóa và viết lại nội dung vào đây
+              khi renderGioHang() được gọi
+            -->
+            <div id="khu-vuc-gio-hang">
+
+              <!-- Trạng thái loading trước khi JS chạy -->
+              <div style="
+                text-align: center;
+                padding: 40px;
+                color: #888;
+              ">
+                ⏳ Đang tải giỏ hàng...
+              </div>
+
+            </div>
+            <!-- /khu-vuc-gio-hang -->
+
+          </div>
+          <!-- /bang-gio-hang -->
+
+          <!-- Nút tiếp tục mua sắm -->
+          <div style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 16px;
+            flex-wrap: wrap;
+            gap: 10px;
+          ">
+            <a href="shop.html" class="btn-phu"
+              style="font-size:.9rem; padding:10px 20px;">
+              ← Tiếp tục mua sắm
+            </a>
+            <button
+              class="btn-chinh"
+              style="font-size:.9rem; padding:10px 20px;"
+              onclick="alert('✔ Đã cập nhật giỏ hàng!')">
+              🔄 Cập nhật giỏ hàng
+            </button>
+          </div>
+
+        </div>
+        <!-- /KHỐI TRÁI -->
+
+        <!-- =====================================================
+             KHỐI PHẢI — Tóm tắt đơn hàng
+             id="khoi-tom-tat" để JS ẩn/hiện khi giỏ trống
+             ===================================================== -->
+        <div class="tom-tat-don" id="khoi-tom-tat">
+
+          <h3>📋 Thông tin đơn hàng</h3>
+
+          <!-- Tạm tính -->
+          <div class="dong-tom-tat">
+            <span>Tạm tính</span>
+            <!--
+              id="tam-tinh" để JS cập nhật số tiền
+              khi người dùng thay đổi số lượng
+            -->
+            <span id="tam-tinh">0₫</span>
+          </div>
+
+          <!-- Phí vận chuyển -->
+          <div class="dong-tom-tat">
+            <span>Phí vận chuyển</span>
+            <span style="color:#28a745; font-weight:700;">
+              Miễn phí
+            </span>
+          </div>
+
+          <!-- Giảm giá -->
+          <div class="dong-tom-tat">
+            <span>Giảm giá voucher</span>
+            <span style="color:#e53935;">−0₫</span>
+          </div>
+
+          <!-- Tổng cộng cuối -->
+          <div class="dong-tom-tat tong-cuoi">
+            <span>💰 Tổng cộng</span>
+            <!--
+              id="tong-cong" để JS cập nhật
+              Tự động thay đổi khi tăng/giảm số lượng
+            -->
+            <span id="tong-cong">0₫</span>
+          </div>
+
+          <!-- Ô nhập mã giảm giá -->
+          <div class="hang-ma-giam">
+            <input
+              type="text"
+              placeholder="Nhập mã giảm giá..."
+            />
+            <button type="button"
+              onclick="alert('⚠ Mã không hợp lệ hoặc đã hết hạn!')">
+              Áp dụng
+            </button>
+          </div>
+
+          <!-- Phương thức thanh toán -->
+          <div style="margin-bottom: 16px;">
+            <p style="
+              font-size: .82rem;
+              font-weight: 700;
+              color: #555;
+              margin-bottom: 10px;
+            ">
+              💳 Phương thức thanh toán:
+            </p>
+            <label style="
+              display:flex; align-items:center;
+              gap:8px; font-size:.88rem;
+              margin-bottom:8px; cursor:pointer;
+            ">
+              <input type="radio" name="phuong-thuc"
+                checked style="accent-color:#28a745;" />
+              🏠 Thanh toán khi nhận hàng (COD)
+            </label>
+            <label style="
+              display:flex; align-items:center;
+              gap:8px; font-size:.88rem;
+              margin-bottom:8px; cursor:pointer;
+            ">
+              <input type="radio" name="phuong-thuc"
+                style="accent-color:#28a745;" />
+              🏦 Chuyển khoản ngân hàng
+            </label>
+            <label style="
+              display:flex; align-items:center;
+              gap:8px; font-size:.88rem; cursor:pointer;
+            ">
+              <input type="radio" name="phuong-thuc"
+                style="accent-color:#28a745;" />
+              📱 Ví điện tử (MoMo / ZaloPay)
+            </label>
+          </div>
+
+          <!--
+            Nút Đặt hàng to, nổi bật
+            id="nut-thanh-toan" để JS gắn sự kiện
+            JS sẽ hiện confirm + xóa giỏ sau khi đặt
+          -->
+          <button
+            class="btn-toan-chieu"
+            id="nut-thanh-toan"
+            style="font-size:1.05rem; padding:14px;">
+            ✅ Đặt hàng ngay
+          </button>
+
+          <!-- Chính sách bảo đảm -->
+          <div style="
+            text-align: center;
+            margin-top: 14px;
+            font-size: .78rem;
+            color: #888;
+            line-height: 1.9;
+          ">
+            🔒 Thanh toán bảo mật 100%<br/>
+            🔄 Đổi trả trong 7 ngày nếu sách lỗi<br/>
+            🚚 Giao hàng toàn quốc 2–5 ngày
+          </div>
+
+        </div>
+        <!-- /KHỐI PHẢI — Tóm tắt đơn -->
+
+      </div>
+      <!-- /luoi-gio-hang -->
+
+    </div>
+    <!-- /container -->
+
+    <!-- =====================================================
+         KHỐI ĐĂNG KÝ BẢN TIN
+         ===================================================== -->
+    <div class="khoi-ban-tin" style="margin-top: 50px;">
+      <h3>📬 Đăng ký nhận bản tin EcoLit</h3>
+      <p>
+        Nhận thông báo sách mới, khuyến mãi độc quyền
+        và tin tức môi trường hàng tuần.
+      </p>
+      <form class="form-ban-tin">
+        <input type="email"
+          placeholder="Nhập địa chỉ email của bạn..." />
+        <button type="submit">Đăng ký ngay</button>
+      </form>
+    </div>
+
+  </main>
+  <!-- /MAIN -->
+
+  <!-- ===== FOOTER DÙNG CHUNG ===== -->
+  <footer class="site-footer">
+    <div class="footer-luoi">
+      <div class="footer-cot">
+        <div class="footer-logo">EcoLit</div>
+        <p>Nhà sách xanh trực tuyến mô phỏng. Đồ án cuối kỳ môn Thiết kế Web.</p>
+      </div>
+      <div class="footer-cot">
+        <h4>Điều hướng</h4>
+        <ul>
+          <li><a href="index.html">🏠 Trang chủ</a></li>
+          <li><a href="shop.html">📚 Cửa hàng</a></li>
+          <li><a href="about.html">🌿 Giới thiệu</a></li>
+          <li><a href="contact.html">✉️ Liên hệ</a></li>
+          <li><a href="thuchanh.html">🧪 Lab thực hành</a></li>
+        </ul>
+      </div>
+      <div class="footer-cot">
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>📞 +84 0123 456 789</li>
+          <li>✉️ contact@ecolit.edu.vn</li>
+          <li>🕐 T2–T7: 8:00 – 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-sv">
+      <p>
+        <strong>Họ và tên: Trương Thanh Đạt</strong> |
+        MSSV: DH52300436 |
+        Lớp: D23_TH04 |
+        Nhóm 9 Thứ 7 Ca 3
+      </p>
+      <p>Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, TP.HCM</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

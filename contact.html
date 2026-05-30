@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLit – Liên hệ</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER DÙNG CHUNG ===== -->
+  <header class="site-header">
+    <div class="header-tren">
+      <div class="logo-ecolit">Eco<span>Lit</span></div>
+      <div class="thanh-tim-kiem">
+        <input type="search" placeholder="Tìm kiếm sách, tác giả, thể loại..." />
+        <button type="button">🔍 Tìm</button>
+      </div>
+      <div class="header-actions">
+        <a href="login.html" class="btn-dang-nhap">👤 Đăng nhập</a>
+        <a href="cart.html" class="btn-gio-hang">
+          🛒 Giỏ hàng
+          <span class="badge-gio-hang" id="badge-gio-hang">0</span>
+        </a>
+      </div>
+    </div>
+    <div class="header-duoi">
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <a href="shop.html">📚 Cửa hàng</a>
+        <a href="about.html">🌿 Giới thiệu</a>
+        <!-- active ở Liên hệ -->
+        <a href="contact.html" class="active">✉️ Liên hệ</a>
+        <a href="login.html">👤 Đăng nhập</a>
+        <a href="cart.html">🛒 Giỏ hàng</a>
+        <a href="thuchanh.html" class="nav-lab">🧪 LAB THỰC HÀNH</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+  <main>
+    <div class="container trang-lien-he">
+
+      <!-- Tiêu đề trang -->
+      <h1 style="
+        font-size: 1.6rem;
+        font-weight: 900;
+        margin-bottom: 6px;
+      ">
+        ✉️ Liên hệ với chúng tôi
+      </h1>
+      <p style="color:#666; font-size:.9rem; margin-bottom:28px;">
+        Chúng tôi luôn sẵn sàng lắng nghe và hỗ trợ bạn
+        trong vòng 24 giờ làm việc.
+      </p>
+
+      <!-- =====================================================
+           LƯỚI 2 CỘT: Thông tin LH | Form LH
+           ===================================================== -->
+      <div class="luoi-lien-he">
+
+        <!-- Cột trái: Thông tin liên hệ -->
+        <div class="the-thong-tin-lh">
+          <h2>📌 Thông tin liên hệ</h2>
+
+          <!-- Địa chỉ -->
+          <div class="hang-thong-tin">
+            <div class="icon-thong-tin">📍</div>
+            <div>
+              <strong>Địa chỉ văn phòng</strong>
+              <span>
+                180 Cao Lỗ, Phường 4,<br/>
+                Quận 8, TP. Hồ Chí Minh
+              </span>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="hang-thong-tin">
+            <div class="icon-thong-tin">✉️</div>
+            <div>
+              <strong>Email hỗ trợ</strong>
+              <span>thanhdat@ecolit.edu.vn</span>
+            </div>
+          </div>
+
+          <!-- Điện thoại -->
+          <div class="hang-thong-tin">
+            <div class="icon-thong-tin">📞</div>
+            <div>
+              <strong>Điện thoại</strong>
+              <span>
+                +84 0123 456 789<br/>
+                +84 0987 654 321
+              </span>
+            </div>
+          </div>
+
+          <!-- Giờ làm việc -->
+          <div class="hang-thong-tin">
+            <div class="icon-thong-tin">🕐</div>
+            <div>
+              <strong>Giờ làm việc</strong>
+              <span>
+                Thứ 2 – Thứ 6: 8:00 – 21:00<br/>
+                Thứ 7 – CN: 9:00 – 18:00
+              </span>
+            </div>
+          </div>
+
+          <!-- Thông tin sinh viên -->
+          <div style="
+            margin-top: 24px;
+            padding: 16px;
+            background: #f0f8f0;
+            border-radius: 10px;
+            border-left: 4px solid #28a745;
+          ">
+            <p style="
+              font-size: .85rem;
+              font-weight: 800;
+              color: #28a745;
+              margin-bottom: 8px;
+            ">
+              👨‍💻 Sinh viên thực hiện
+            </p>
+            <p style="font-size:.85rem; color:#444; line-height:1.9;">
+              <strong>Trương Thanh Đạt</strong><br/>
+              MSSV: DH52300436<br/>
+              Lớp: D23_TH04 | Nhóm 9 Thứ 7 Ca 3<br/>
+              180 Cao Lỗ, P.4, Q.8, TP.HCM
+            </p>
+          </div>
+
+          <!-- Mạng xã hội giả lập -->
+          <div style="margin-top: 20px;">
+            <p style="
+              font-size:.85rem;
+              font-weight:700;
+              color:#555;
+              margin-bottom:10px;
+            ">
+              🌐 Theo dõi chúng tôi:
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="#" style="
+                padding:7px 14px;
+                border-radius:20px;
+                background:#e8f5e9;
+                color:#28a745;
+                font-size:.82rem;
+                font-weight:700;
+              ">📘 Facebook</a>
+              <a href="#" style="
+                padding:7px 14px;
+                border-radius:20px;
+                background:#e8f5e9;
+                color:#28a745;
+                font-size:.82rem;
+                font-weight:700;
+              ">📸 Instagram</a>
+              <a href="#" style="
+                padding:7px 14px;
+                border-radius:20px;
+                background:#e8f5e9;
+                color:#28a745;
+                font-size:.82rem;
+                font-weight:700;
+              ">▶️ YouTube</a>
+            </div>
+          </div>
+
+        </div>
+        <!-- /Cột trái -->
+
+        <!-- Cột phải: Form liên hệ -->
+        <div class="the-form-lh">
+          <h2>📝 Gửi lời nhắn</h2>
+
+          <!-- =====================================================
+               FORM LIÊN HỆ
+               id="form-lien-he" để JS gắn sự kiện submit
+               Validation: họ tên + email + lời nhắn
+               ===================================================== -->
+          <form id="form-lien-he" novalidate>
+
+            <!-- Hàng 2 cột: Họ tên | Email -->
+            <div class="hang-form-doi">
+
+              <!-- Trường Họ và tên -->
+              <div class="truong-nhap">
+                <label for="ho-ten-lh">👤 Họ và tên</label>
+                <input
+                  type="text"
+                  id="ho-ten-lh"
+                  name="hoten"
+                  placeholder="Nhập họ và tên..."
+                />
+                <!-- Span lỗi họ tên -->
+                <span class="loi-nhap" id="loi-ho-ten"></span>
+              </div>
+
+              <!-- Trường Email -->
+              <div class="truong-nhap">
+                <label for="email-lh">📧 Email</label>
+                <input
+                  type="email"
+                  id="email-lh"
+                  name="email"
+                  placeholder="VD: ten@gmail.com"
+                />
+                <!-- Span lỗi email liên hệ -->
+                <span class="loi-nhap" id="loi-email-lh-span"></span>
+              </div>
+
+            </div>
+            <!-- /hang-form-doi -->
+
+            <!-- Số điện thoại -->
+            <div class="truong-nhap">
+              <label for="sdt-lh">📞 Số điện thoại (không bắt buộc)</label>
+              <input
+                type="tel"
+                id="sdt-lh"
+                name="sdt"
+                placeholder="VD: 0901 234 567"
+              />
+            </div>
+
+            <!-- Chủ đề -->
+            <div class="truong-nhap">
+              <label for="chu-de-lh">📌 Chủ đề</label>
+              <select id="chu-de-lh" name="chude">
+                <option value="">-- Chọn chủ đề --</option>
+                <option>Hỏi về sách / đặt hàng</option>
+                <option>Vận chuyển & giao hàng</option>
+                <option>Đổi trả sản phẩm</option>
+                <option>Hợp tác & phân phối</option>
+                <option>Góp ý / phản hồi</option>
+                <option>Khác</option>
+              </select>
+            </div>
+
+            <!-- Lời nhắn -->
+            <div class="truong-nhap">
+              <label for="loi-nhan-lh">💬 Lời nhắn</label>
+              <textarea
+                id="loi-nhan-lh"
+                name="loinhan"
+                rows="5"
+                placeholder="Nhập nội dung bạn muốn nhắn gửi..."
+              ></textarea>
+              <!-- Span lỗi lời nhắn -->
+              <span class="loi-nhap" id="loi-loi-nhan"></span>
+            </div>
+
+            <!-- Checkbox đồng ý -->
+            <label style="
+              display:flex;
+              align-items:flex-start;
+              gap:9px;
+              font-size:.85rem;
+              color:#555;
+              margin-bottom:18px;
+              cursor:pointer;
+              line-height:1.5;
+            ">
+              <input type="checkbox"
+                style="accent-color:#28a745;margin-top:3px;" />
+              Tôi đồng ý để EcoLit lưu trữ thông tin liên hệ
+              này nhằm mục đích hỗ trợ khách hàng theo
+              <a href="#" style="color:#28a745;">
+                Chính sách bảo mật
+              </a>.
+            </label>
+
+            <!-- Nút gửi -->
+            <button type="submit" class="btn-toan-chieu">
+              ✉️ Gửi lời nhắn
+            </button>
+
+          </form>
+          <!-- /form-lien-he -->
+
+        </div>
+        <!-- /Cột phải -->
+
+      </div>
+      <!-- /luoi-lien-he -->
+
+    </div>
+    <!-- /container -->
+  </main>
+
+  <!-- ===== FOOTER DÙNG CHUNG ===== -->
+  <footer class="site-footer">
+    <div class="footer-luoi">
+      <div class="footer-cot">
+        <div class="footer-logo">EcoLit</div>
+        <p>Nhà sách xanh trực tuyến mô phỏng. Đồ án cuối kỳ môn Thiết kế Web.</p>
+      </div>
+      <div class="footer-cot">
+        <h4>Điều hướng</h4>
+        <ul>
+          <li><a href="index.html">🏠 Trang chủ</a></li>
+          <li><a href="shop.html">📚 Cửa hàng</a></li>
+          <li><a href="about.html">🌿 Giới thiệu</a></li>
+          <li><a href="contact.html">✉️ Liên hệ</a></li>
+          <li><a href="thuchanh.html">🧪 Lab thực hành</a></li>
+        </ul>
+      </div>
+      <div class="footer-cot">
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>📞 +84 0123 456 789</li>
+          <li>✉️ contact@ecolit.edu.vn</li>
+          <li>🕐 T2–T7: 8:00 – 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-sv">
+      <p>
+        <strong>Họ và tên: Trương Thanh Đạt</strong> |
+        MSSV: DH52300436 |
+        Lớp: D23_TH04 |
+        Nhóm 9 Thứ 7 Ca 3
+      </p>
+      <p>Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, TP.HCM</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

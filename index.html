@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLit – Nhà Sách Xanh</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       HEADER DÙNG CHUNG
+       ===================================================== -->
+  <header class="site-header">
+
+    <!-- Tầng 1: Logo | Tìm kiếm | Đăng nhập + Giỏ hàng -->
+    <div class="header-tren">
+
+      <div class="logo-ecolit">Eco<span>Lit</span></div>
+
+      <div class="thanh-tim-kiem">
+        <input type="search" placeholder="Tìm kiếm sách, tác giả, thể loại..." />
+        <button type="button">🔍 Tìm</button>
+      </div>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn-dang-nhap">👤 Đăng nhập</a>
+        <a href="cart.html" class="btn-gio-hang">
+          🛒 Giỏ hàng
+          <!-- Badge số lượng — JS cập nhật từ localStorage -->
+          <span class="badge-gio-hang" id="badge-gio-hang">0</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Tầng 2: Menu điều hướng căn giữa -->
+    <div class="header-duoi">
+      <nav>
+        <!-- class="active" đánh dấu trang đang đứng -->
+        <a href="index.html" class="active">🏠 Trang chủ</a>
+        <a href="shop.html">📚 Cửa hàng</a>
+        <a href="about.html">🌿 Giới thiệu</a>
+        <a href="contact.html">✉️ Liên hệ</a>
+        <a href="login.html">👤 Đăng nhập</a>
+        <a href="cart.html">🛒 Giỏ hàng</a>
+        <!-- Mục LAB nổi bật theo yêu cầu -->
+        <a href="thuchanh.html" class="nav-lab">🧪 LAB THỰC HÀNH</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+  <main>
+
+    <!-- =====================================================
+         HERO BANNER LỚN
+         Background gradient xanh + text bắt mắt
+         ===================================================== -->
+    <section class="hero-banner">
+      <!-- Lớp nền trang trí -->
+      <div class="anh-nen"></div>
+
+      <div class="hero-noi-dung">
+
+        <!-- Nội dung text bên trái -->
+        <div class="hero-text">
+          <span class="nhan-nho">🌿 Nhà sách xanh số 1 Việt Nam</span>
+
+          <h1>
+            Đọc sách xanh —<br/>
+            Sống <em>bền vững</em><br/>
+            hơn mỗi ngày
+          </h1>
+
+          <p>
+            Khám phá hàng trăm đầu sách về môi trường,
+            lối sống xanh, kinh tế bền vững và bảo tồn
+            thiên nhiên. Mỗi cuốn sách là một hành động
+            yêu thương hành tinh.
+          </p>
+
+          <!-- Các nút CTA -->
+          <div class="hero-btns">
+            <a href="shop.html" class="btn-hero-chinh">
+              📚 Khám phá ngay
+            </a>
+            <a href="about.html" class="btn-hero-phu">
+              🌱 Về dự án
+            </a>
+          </div>
+
+          <!-- Thống kê nhỏ phía dưới -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>500+</strong>
+              <span>Đầu sách</span>
+            </div>
+            <div class="stat-item">
+              <strong>10.000+</strong>
+              <span>Độc giả</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.9⭐</strong>
+              <span>Đánh giá</span>
+            </div>
+          </div>
+        </div>
+        <!-- /hero-text -->
+
+        <!-- Ảnh minh hoạ bên phải -->
+        <div class="hero-anh" style="width:320px; flex-shrink:0;">
+  <svg viewBox="0 0 680 520" width="100%" ...>
+    <!-- Dán toàn bộ SVG ở trên vào đây -->
+  </svg>
+</div>
+
+      </div>
+    </section>
+    <!-- /HERO BANNER -->
+
+    <!-- =====================================================
+         DANH MỤC NỔI BẬT
+         Các ô vuông icon theo thể loại sách
+         ===================================================== -->
+    <section class="section-padding">
+      <div class="container">
+        <h2 class="tieu-de-section">📂 Danh mục nổi bật</h2>
+
+        <div class="luoi-danh-muc">
+          <!-- Mỗi ô là link đến trang shop với thể loại tương ứng -->
+          <a href="shop.html" class="the-danh-muc">
+            <span class="icon-dm">🌿</span>
+            <div class="ten-dm">Môi trường</div>
+            <div class="so-sp">48 cuốn sách</div>
+          </a>
+
+          <a href="shop.html" class="the-danh-muc">
+            <span class="icon-dm">♻️</span>
+            <div class="ten-dm">Tái chế</div>
+            <div class="so-sp">32 cuốn sách</div>
+          </a>
+
+          <a href="shop.html" class="the-danh-muc">
+            <span class="icon-dm">🌱</span>
+            <div class="ten-dm">Lối sống xanh</div>
+            <div class="so-sp">56 cuốn sách</div>
+          </a>
+
+          <a href="shop.html" class="the-danh-muc">
+            <span class="icon-dm">📊</span>
+            <div class="ten-dm">Kinh tế bền vững</div>
+            <div class="so-sp">41 cuốn sách</div>
+          </a>
+
+          <a href="shop.html" class="the-danh-muc">
+            <span class="icon-dm">🏙️</span>
+            <div class="ten-dm">Đô thị xanh</div>
+            <div class="so-sp">27 cuốn sách</div>
+          </a>
+
+          <a href="shop.html" class="the-danh-muc">
+            <span class="icon-dm">🌊</span>
+            <div class="ten-dm">Bảo tồn biển</div>
+            <div class="so-sp">19 cuốn sách</div>
+          </a>
+
+          <a href="shop.html" class="the-danh-muc">
+            <span class="icon-dm">☀️</span>
+            <div class="ten-dm">Năng lượng sạch</div>
+            <div class="so-sp">35 cuốn sách</div>
+          </a>
+
+          <a href="shop.html" class="the-danh-muc">
+            <span class="icon-dm">🌾</span>
+            <div class="ten-dm">Nông nghiệp sạch</div>
+            <div class="so-sp">23 cuốn sách</div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- /DANH MỤC -->
+
+    <!-- =====================================================
+         SÁCH BÁN CHẠY
+         Lưới 4 sản phẩm nổi bật
+         ===================================================== -->
+    <section class="section-padding" style="padding-top: 0;">
+      <div class="container">
+        <h2 class="tieu-de-section">🔥 Sách bán chạy</h2>
+
+        <div class="luoi-sach">
+
+          <!-- ===== Sách 1 ===== -->
+          <div class="the-sach">
+            <a href="#">
+              <!-- Ảnh giả — thay bằng <img src="anh/sp1.jpg" alt="Tên sách"> -->
+              <div class="anh-gia" style="height: 220px;"><img src="images/hinhsp2.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">	
+Quất Tử Bất Toan</div>
+              <div class="ten-sach">Hà Thanh Hải Yến</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">147.000₫</span>
+                <span class="gia-cu">190.000₫</span>
+              </div>
+            </div>
+            <!-- data-id="sp1" để JS lấy id khi thêm giỏ -->
+            <button class="btn-them-gio" data-id="sp1">
+              + Thêm vào giỏ
+            </button>
+          </div>
+
+          <!-- ===== Sách 2 ===== -->
+          <div class="the-sach">
+            <a href="#">
+              <div class="anh-gia" style="height: 220px;"><img src="images/hinhsp1.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">	
+Peter Wohlleben</div>
+              <div class="ten-sach">Đời Sống Bí Ẩn Của Cây</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">240.000₫</span>
+                <span class="gia-cu">320.000₫</span>
+              </div>
+            </div>
+            <button class="btn-them-gio" data-id="sp2">
+              + Thêm vào giỏ
+            </button>
+          </div>
+
+          <!-- ===== Sách 3 ===== -->
+          <div class="the-sach">
+            <a href="#">
+              <div class="anh-gia" style="height: 220px;"><img src="images/hinhsp3.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Tuế Kiến</div>
+              <div class="ten-sach">Hồ Điệp Và Kình Ngư</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">189.000₫</span>
+                <span class="gia-cu">250.000₫</span>
+              </div>
+            </div>
+            <button class="btn-them-gio" data-id="sp3">
+              + Thêm vào giỏ
+            </button>
+          </div>
+
+          <!-- ===== Sách 4 ===== -->
+          <div class="the-sach">
+            <a href="#">
+              <div class="anh-gia" style="height: 220px;"><img src="images/hinhsp4.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Hector Malot</div>
+              <div class="ten-sach">Không Gia Đình</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">299.000₫</span>
+                <span class="gia-cu">380.000₫</span>
+              </div>
+            </div>
+            <button class="btn-them-gio" data-id="sp4">
+              + Thêm vào giỏ
+            </button>
+          </div>
+
+          <!-- ===== Sách 5 ===== -->
+          <div class="the-sach">
+            <a href="#">
+              <div class="anh-gia" style="height: 220px;"><img src="images/hinhsp5.jpg" alt="images"></div>
+            </a>
+            <div class="info-sach">
+              <div class="ten-thuong-hieu">Fredrik Backman</div>
+              <div class="ten-sach">Beartown - Thị Trấn Nhỏ, Giấc Mơ Lớn</div>
+              <div class="khoi-gia">
+                <span class="gia-moi">210.000₫</span>
+                <span class="gia-cu">280.000₫</span>
+              </div>
+            </div>
+            <button class="btn-them-gio" data-id="sp5">
+              + Thêm vào giỏ
+            </button>
+          </div>
+
+        </div>
+        <!-- /luoi-sach -->
+
+        <!-- Nút xem thêm -->
+        <div style="text-align: center; margin-top: 32px;">
+          <a href="shop.html" class="btn-chinh">
+            Xem toàn bộ cửa hàng →
+          </a>
+        </div>
+
+      </div>
+    </section>
+    <!-- /SÁCH BÁN CHẠY -->
+
+    <!-- =====================================================
+         KHỐI KHUYẾN MÃI NỔI BẬT
+         Nền màu xanh, có badge phần trăm giảm
+         ===================================================== -->
+    <section class="section-padding" style="padding-top: 0;">
+      <div class="container">
+        <div class="khoi-khuyen-mai">
+
+          <!-- Nội dung text trái -->
+          <div class="khuyen-mai-text">
+            <h2>🎉 Tuần lễ Sách Xanh!</h2>
+            <p>
+              Giảm giá đặc biệt toàn bộ sách về môi trường
+              và lối sống bền vững. Mua 2 tặng 1 — chỉ trong
+              tuần này!
+            </p>
+            <div style="margin-top: 20px;">
+              <a href="shop.html" class="btn-hero-chinh">
+                Mua ngay →
+              </a>
+            </div>
+          </div>
+
+          <!-- Badge phần trăm giảm -->
+          <div class="khuyen-mai-badge">
+            <div class="phan-tram">-30%</div>
+            <div class="chu-giam">toàn bộ đơn hàng</div>
+            <div style="
+              margin-top: 10px;
+              font-size: .78rem;
+              color: #888;
+            ">
+              Dùng mã: <strong>XANH30</strong>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- /KHUYẾN MÃI -->
+
+    <!-- =====================================================
+         SÁCH MỚI NHẤT
+         ===================================================== -->
+    
+
+    <!-- =====================================================
+         ĐĂNG KÝ BẢN TIN
+         ===================================================== -->
+    <div class="khoi-ban-tin">
+      <h3>📬 Đăng ký nhận bản tin EcoLit</h3>
+      <p>Nhận thông báo sách mới, khuyến mãi và tin tức môi trường hàng tuần.</p>
+      <form class="form-ban-tin">
+        <input type="email" placeholder="Nhập địa chỉ email của bạn..." />
+        <button type="submit">Đăng ký</button>
+      </form>
+    </div>
+
+  </main>
+  <!-- /MAIN -->
+
+  <!-- =====================================================
+       FOOTER DÙNG CHUNG
+       KHÔNG dùng Google Maps theo yêu cầu
+       BẮT BUỘC có thông tin sinh viên đúng format
+       ===================================================== -->
+  <footer class="site-footer">
+    <div class="footer-luoi">
+
+      <!-- Cột 1: Logo & Mô tả -->
+      <div class="footer-cot">
+        <div class="footer-logo">EcoLit</div>
+        <p>
+          EcoLit là nhà sách xanh trực tuyến mô phỏng,
+          nơi mỗi trang sách là một hành động bảo vệ
+          môi trường. Dự án đồ án cuối kỳ môn Thiết kế Web.
+        </p>
+      </div>
+
+      <!-- Cột 2: Điều hướng nhanh -->
+      <div class="footer-cot">
+        <h4>Điều hướng</h4>
+        <ul>
+          <li><a href="index.html">🏠 Trang chủ</a></li>
+          <li><a href="shop.html">📚 Cửa hàng</a></li>
+          <li><a href="about.html">🌿 Giới thiệu</a></li>
+          <li><a href="contact.html">✉️ Liên hệ</a></li>
+          <li><a href="thuchanh.html">🧪 Lab thực hành</a></li>
+        </ul>
+      </div>
+
+      <!-- Cột 3: Thông tin liên hệ -->
+      <div class="footer-cot">
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>📞 +84 0123 456 789</li>
+          <li>✉️ contact@ecolit.edu.vn</li>
+          <li>🕐 T2–T7: 8:00 – 21:00</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Dòng thông tin sinh viên BẮT BUỘC theo yêu cầu đề bài -->
+    <div class="footer-sv">
+      <!-- Dòng 1: Thông tin cá nhân -->
+      <p>
+        <strong>Họ và tên: Trương Thanh Đạt</strong> |
+        MSSV: DH52300436 |
+        Lớp: D23_TH04 |
+        Nhóm 9 Thứ 7 Ca 3
+      </p>
+      <!-- Dòng 2: Địa chỉ -->
+      <p>
+        Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, TP.HCM
+      </p>
+    </div>
+  </footer>
+  <!-- /FOOTER -->
+
+  <!-- Nhúng file JavaScript chung -->
+  <script src="main.js"></script>
+</body>
+</html>
